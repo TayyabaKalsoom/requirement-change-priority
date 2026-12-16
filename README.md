@@ -14,6 +14,10 @@ Code, processed data, result tables and prototype for the study by Tayyaba Kalso
 | `result_tables.zip` | Result tables |
 | `rating_sheet_blank.xlsx` | Blank rating sheet for 150 requirements (no ratings included) |
 | `prototype_app.zip`, `prototype_forest.zip`, `prototype_sample_data.zip` | Streamlit prototype, trained models, Fineract sample |
+| `mongodb_download_jira.py`, `mongodb_test_new_project.py`, `mongodb_make_sample.py` | MongoDB SERVER test: download, train-on-five-projects test, sample maker |
+| `mongodb_change_metrics.csv`, `mongodb_priority_metrics.csv`, `mongodb_server_forecasts.csv.gz` | MongoDB SERVER metrics and per-requirement forecasts with reasons |
+| `ablation_*.py`, `ablation_*.csv` | Ablation scripts for Phase 1 and Phase 2 and their result tables |
+| `rater_edit_rating_200_two_raters.csv`, `developer_check_mongodb_30.tsv` | Judgements of 200 edits by two raters (R1, R2) and one developer's check of 30 explanations; no names |
 
 ## Run the prototype
 1. Extract the three `prototype_*.zip` files into the same folder. They merge into `prototype/`.
@@ -24,6 +28,10 @@ The processed tables are derived from public Apache Jira records:
 Diamantopoulos T, Nastos DN, Symeonidis A. Apache Jira issue tracking dataset, version 3. Zenodo; 2024.
 https://doi.org/10.5281/zenodo.14253918 (CC BY 4.0).
 Fineract records were collected from https://issues.apache.org/jira on 11 December 2026.
+MongoDB SERVER records were collected from https://jira.mongodb.org on 16 December 2026 with `mongodb_download_jira.py`. Issue text belongs to the projects; the repository stores processed forecasts, and raw text can be downloaded again by issue key.
+
+## Licence
+Code: MIT (see `LICENSE`). Processed Apache tables: CC BY 4.0, as the source dataset.
 
 ## Changes to the shared data
 Email addresses, user mentions and strings that look like passwords or keys were replaced by
