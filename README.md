@@ -16,6 +16,8 @@ Code, processed data, result tables and prototype for the study by Tayyaba Kalso
 | `prototype_app.zip`, `prototype_forest.zip`, `prototype_sample_data.zip` | Streamlit prototype, trained models, Fineract sample |
 | `mongodb_download_jira.py`, `mongodb_test_new_project.py`, `mongodb_make_sample.py` | MongoDB SERVER test: download, train-on-five-projects test, sample maker |
 | `mongodb_change_metrics.csv`, `mongodb_priority_metrics.csv`, `mongodb_server_forecasts.csv.gz` | MongoDB SERVER metrics and per-requirement forecasts with reasons |
+| `qt_test/download_jira_cloud.py`, `qt_test/test_new_project.py` | Qt QTBUG test: download from Atlassian Cloud Jira and train-on-five-projects test |
+| `qt_test/qt_change_metrics.csv`, `qt_test/qt_priority_metrics.csv`, `qt_test/qt_qtbug_forecasts.csv.gz` | Qt QTBUG metrics and per-requirement forecasts (3,969 requirements) with reasons |
 | `ablation_*.py`, `ablation_*.csv` | Ablation scripts for Phase 1 and Phase 2 and their result tables |
 | `rater_edit_rating_200_two_raters.csv`, `developer_check_mongodb_30.tsv` | Judgements of 200 edits by two raters (R1, R2) and one developer's check of 30 explanations; no names |
 
@@ -28,7 +30,7 @@ The processed tables are derived from public Apache Jira records:
 Diamantopoulos T, Nastos DN, Symeonidis A. Apache Jira issue tracking dataset, version 3. Zenodo; 2024.
 https://doi.org/10.5281/zenodo.14253918 (CC BY 4.0).
 Fineract records were collected from https://issues.apache.org/jira on 11 December 2026.
-MongoDB SERVER records were collected from https://jira.mongodb.org on 16 December 2026 with `mongodb_download_jira.py`. Issue text belongs to the projects; the repository stores processed forecasts, and raw text can be downloaded again by issue key.
+MongoDB SERVER records were collected from https://jira.mongodb.org on 16 December 2026 with `mongodb_download_jira.py`. Qt QTBUG records (Suggestion and User Story issues created 2012 to April 2018) were collected from https://qt-project.atlassian.net on 18 December 2026 with `qt_test/download_jira_cloud.py`. Issue text belongs to the projects; the repository stores processed forecasts, and raw text can be downloaded again by issue key.
 
 ## Licence
 Code: MIT (see `LICENSE`). Processed Apache tables: CC BY 4.0, as the source dataset.
