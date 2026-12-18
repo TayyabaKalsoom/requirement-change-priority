@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Requirement change and priority framework"
+version: v1.1
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/TayyabaKalsoom/requirement-change-priority"
+abstract: "Code, processed data, results and prototype for early prediction of frequently changed requirements and their priority using explainable AI. Includes the MongoDB SERVER and Qt QTBUG unseen-project tests, ablation scripts, rater and developer data, and the MIT licence."
+authors:
+  - family-names: Kalsoom
+    given-names: Tayyaba
+    orcid: "https://orcid.org/0009-0007-3581-8741"
+    affiliation: "PMAS-Arid Agriculture University, Rawalpindi, Pakistan"
